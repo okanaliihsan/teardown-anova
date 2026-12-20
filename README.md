@@ -5,6 +5,8 @@ G*Power 3.1.9.7'nin **"F tests → ANOVA: Fixed effects, omnibus, one-way"** hes
 > Bu yazılım **G*Power değildir** ve onun yerine geçmez. G*Power'ın yazarlarına atıf: aşağıda, [Atıf](#atıf-ve-etik).
 > Test ailesi: **3 · F testi, tek yönlü ANOVA (üç tedavi kolu)**. Bireysel çalışma.
 
+🎬 **Demo videosu:** https://youtube.com/shorts/Rk3UZtXFD6A
+
 ## Tamamlanan katmanlar
 
 | Katman | Durum | Kanıt |
@@ -160,7 +162,7 @@ Ayrıntılar: [`HALLUCINATIONS.md`](HALLUCINATIONS.md), [`AGENT_COST.md`](AGENT_
 
 ## Demo
 
-**60 saniyelik CLI videosu:** [docs/demo.mp4](docs/demo.mp4)  
+**60 saniyelik CLI videosu:** [YouTube](https://youtube.com/shorts/Rk3UZtXFD6A) · dosya: [docs/demo.mp4](docs/demo.mp4)  
 Senaryo ve komutlar: [`docs/DEMO.md`](docs/DEMO.md)
 
 ## Repo haritası (yönergedeki teslim listesi)
